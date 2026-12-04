@@ -50,3 +50,12 @@ A container of atoms (`&self`, or a space from `new-space`). Used to separate kn
 
 ## Equality rule
 A definition of the form `(= pattern body)` meaning the pattern can reduce to the body.
+
+## Recursion
+A rule that refers to itself. In this repo, numeric recursion uses `if` guards; list recursion walks `Cons`/`Nil`; knowledge recursion walks relations like `Parent` for `ancestor`.
+
+## let / chain
+Helpers for temporary bindings while evaluating an expression. `let` binds a value into a body; `chain` evaluates an expression first, then binds the result.
+
+## case
+A branching form that matches a value against several patterns and returns the matching branch result.

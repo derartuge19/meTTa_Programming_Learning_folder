@@ -44,6 +44,7 @@ Important distinction:
 | `atomspace.metta` | Spaces and atom operations |
 | `queries.metta` | Query patterns |
 | `relationships.metta` | Multi-argument relations |
+| `recursive-queries.metta` | Transitive / ancestor-style recursion |
 | `university-knowledge-base.metta` | Small university KB |
 
 ## Common mistakes

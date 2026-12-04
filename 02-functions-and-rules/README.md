@@ -35,7 +35,10 @@ Right side = replacement body.
 | `basic-functions.metta` | Simple equality rules |
 | `pattern-matching.metta` | Structured patterns |
 | `multiple-rules.metta` | Several rules for one name |
-| `recursion.metta` | Safe recursion with `if` |
+| `recursion.metta` | Numeric recursion (`fact`, `pow2`, `fib`) |
+| `list-recursion.metta` | Recursion over Cons/Nil lists |
+| `let-and-chain.metta` | Temporary bindings with `let` / `chain` |
+| `case-expressions.metta` | Branching with `case` |
 | `function-composition.metta` | Combining functions |
 
 ## Common mistakes

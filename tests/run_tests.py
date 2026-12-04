@@ -92,6 +92,28 @@ def main() -> int:
             "(= (coin) Heads)\n(= (coin) Tails)\n!(collapse (coin))",
             lambda r: r and set(str(r[0][0]).strip("()").split()) == {"Heads", "Tails"},
         ),
+        (
+            "fib-recursion",
+            "(= (fib $n) (if (< $n 2) $n (+ (fib (- $n 1)) (fib (- $n 2)))))\n!(fib 6)",
+            lambda r: r and str(r[0][0]) == "8",
+        ),
+        (
+            "list-sum",
+            """(= (head (Cons $h $t)) $h)
+(= (tail (Cons $h $t)) $t)
+(= (sum-list $xs) (if (== $xs Nil) 0 (+ (head $xs) (sum-list (tail $xs)))))
+!(sum-list (Cons 1 (Cons 2 (Cons 3 Nil))))""",
+            lambda r: r and str(r[0][0]) == "6",
+        ),
+        (
+            "ancestor-query",
+            """(Parent A B)
+(Parent B C)
+(= (ancestor $a $d) (match &self (Parent $a $d) True))
+(= (ancestor $a $d) (match &self (Parent $a $m) (if (ancestor $m $d) True (empty))))
+!(ancestor A C)""",
+            lambda r: r and str(r[0][0]) == "True",
+        ),
     ]
 
     for name, code, pred in semantic_tests:
@@ -102,6 +124,10 @@ def main() -> int:
     files = [
         "01-fundamentals/arithmetic.metta",
         "02-functions-and-rules/recursion.metta",
+        "02-functions-and-rules/list-recursion.metta",
+        "02-functions-and-rules/let-and-chain.metta",
+        "02-functions-and-rules/case-expressions.metta",
+        "03-knowledge-representation/recursive-queries.metta",
         "03-knowledge-representation/university-knowledge-base.metta",
         "04-logic-and-reasoning/reasoning-system.metta",
         "05-types-and-data-structures/lists.metta",

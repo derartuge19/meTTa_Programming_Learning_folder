@@ -37,11 +37,14 @@ Read `01-fundamentals/README.md`, then study files in this order:
 2. `pattern-matching.metta`
 3. `multiple-rules.metta`
 4. `recursion.metta`
-5. `function-composition.metta`
+5. `list-recursion.metta`
+6. `let-and-chain.metta`
+7. `case-expressions.metta`
+8. `function-composition.metta`
 
-**Goal:** write equality rules and a safe recursive function using `if`.
+**Goal:** write equality rules and safe recursive functions (`fact`, list recursion) using `if`.
 
-**Checkpoint:** write `(= (double $x) (* $x 2))` and run it.
+**Checkpoint:** write `(= (double $x) (* $x 2))` and run `(fact 5)`.
 
 ---
 
@@ -51,11 +54,12 @@ Read `01-fundamentals/README.md`, then study files in this order:
 2. `atomspace.metta`
 3. `queries.metta`
 4. `relationships.metta`
-5. `university-knowledge-base.metta`
+5. `recursive-queries.metta`
+6. `university-knowledge-base.metta`
 
-**Goal:** store facts and retrieve them with `match`.
+**Goal:** store facts, retrieve them with `match`, and write transitive recursive queries.
 
-**Checkpoint:** query all courses taught by a lecturer.
+**Checkpoint:** explain how `ancestor` uses a base case + recursive case.
 
 ---
 

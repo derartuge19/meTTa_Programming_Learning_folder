@@ -160,11 +160,11 @@ Atoms, symbols, variables, expressions, evaluation, and arithmetic.
 
 ### 02 — Functions and Rules
 
-Equality rules, pattern matching, multiple rules, recursion, and composition.
+Equality rules, pattern matching, multiple rules, numeric/list recursion, `let`/`chain`, `case`, and composition.
 
 ### 03 — Knowledge Representation
 
-Facts, AtomSpace, queries, relationships, and a small university knowledge base.
+Facts, AtomSpace, queries, relationships, recursive/transitive queries, and a small university knowledge base.
 
 ### 04 — Logic and Reasoning
 
